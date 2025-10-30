@@ -1,0 +1,22 @@
+@charset "ISO-8859-1";
+.wrapper{
+	align-items: center;
+	background-color: rgb;
+	border-color:yellow;
+	border: 1opx solid;
+	border-style:solid;
+	border-radius: 10px;
+	display: flex;
+	flex-direction: column;
+	margin: 50px 400px;
+	border:2.4px 78.4px 2.4px 0px;
+	padding: 60px 0;
+	position: relative;
+	vertical-align: baseline;
+	background:transparent;
+}
+body{
+        background-size: cover;
+        background-repeat: no-repeat;
+        color: #fff;
+    }
